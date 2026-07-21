@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  --org-primary: #0ea5e9;
+  --org-secondary: #0369a1;
+  --org-bg-image: none;
+  --background: #f0f9ff;
+  --foreground: #0c4a6e;
+  --card: #ffffff;
+  --muted: #e0f2fe;
+  --border: #bae6fd;
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Segoe UI", "Nunito", system-ui, sans-serif;
+  color: var(--foreground);
+  background:
+    linear-gradient(160deg, color-mix(in srgb, var(--org-primary) 12%, #f8fafc), #f1f5f9 45%, color-mix(in srgb, var(--org-secondary) 10%, #fff)),
+    var(--org-bg-image);
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--org-primary), var(--org-secondary));
+  color: white;
+  border: none;
+  border-radius: 999px;
+  padding: 0.65rem 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--org-primary) 35%, transparent);
+}
+
+.btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.card-surface {
+  background: color-mix(in srgb, white 88%, transparent);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.input-field {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.65rem 0.85rem;
+  background: white;
+  font-size: 1rem;
+}
+
+.input-field:focus {
+  outline: 2px solid color-mix(in srgb, var(--org-primary) 50%, transparent);
+  border-color: var(--org-primary);
+}

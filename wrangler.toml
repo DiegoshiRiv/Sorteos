@@ -1,0 +1,11 @@
+# Cloudflare Pages + OpenNext (preparación)
+# Deploy cuando el proyecto esté listo:
+#   npx @opennextjs/cloudflare build
+#   npx wrangler pages deploy
+
+name = "sorteos"
+compatibility_date = "2026-01-14"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+# directory = ".open-next/assets"

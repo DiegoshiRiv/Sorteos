@@ -1,0 +1,31 @@
+# dependencies
+node_modules
+.pnp
+.pnp.js
+
+# next
+.next
+out
+build
+dist
+
+# env
+.env
+.env.*
+!.env.example
+
+# debug / ide
+.DS_Store
+*.pem
+.vscode
+.idea
+
+# typescript
+*.tsbuildinfo
+
+# misc
+_pgo_extract.txt
+.agents
+skills-lock.json
+_legacy
+
